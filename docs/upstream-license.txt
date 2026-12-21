@@ -1,0 +1,4 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Make-Your-Own-Customisable-Desktop-LED-Neon-Signs-/ by DIY Machines. Covers the article text, the attached print files and the author photos.
+PCB: PCBWay shared project https://www.pcbway.com/project/shareproject/Desktop_Neon_Effect_LED_Signs_9ae14310.html - CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
